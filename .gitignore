@@ -1,0 +1,18 @@
+# IDEs and environments
+.vscode/
+__pycache__/
+
+# Datasets, inputs, and outputs
+dataset/
+inputs/
+outputs/
+garments/
+extra copies/
+
+# Heavy Model weights
+models/
+accessories_model/
+ATTYR-efficientnetv2-M/
+*.pt
+*.pth
+*.h5
