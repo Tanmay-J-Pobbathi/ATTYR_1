@@ -1,0 +1,22 @@
+--extra-index-url https://download.pytorch.org/whl/cu121
+
+torch
+torchvision
+torchaudio
+numpy
+opencv-python
+Pillow
+transformers
+rembg
+segment-anything
+groundingdino-py
+opencv-python
+numpy
+Pillow
+transformers
+rembg
+# PyTorch (Note: The command below assumes CPU. If you have an NVIDIA GPU, install via PyTorch's website)
+torch
+torchvision
+# xFormers (Optional, but fixes the warnings in your logs)
+xformers
