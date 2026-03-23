@@ -1,0 +1,712 @@
+[
+    {
+        "id": "G_001",
+        "category": "clothing",
+        "garment_type": "shirt",
+        "color": "white",
+        "usage": "formal",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "slim"
+    },
+    {
+        "id": "G_002",
+        "category": "clothing",
+        "garment_type": "trousers",
+        "color": "black",
+        "usage": "formal",
+        "gender": "men",
+        "material": "wool",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_003",
+        "category": "clothing",
+        "garment_type": "blazer",
+        "color": "navy blue",
+        "usage": "formal",
+        "gender": "men",
+        "material": "wool",
+        "pattern": "solid",
+        "fit": "slim"
+    },
+    {
+        "id": "G_004",
+        "category": "clothing",
+        "garment_type": "shirt",
+        "color": "light blue",
+        "usage": "formal",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "striped",
+        "fit": "regular"
+    },
+    {
+        "id": "G_005",
+        "category": "clothing",
+        "garment_type": "tshirt",
+        "color": "black",
+        "usage": "casual",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "printed",
+        "fit": "regular"
+    },
+    {
+        "id": "G_006",
+        "category": "clothing",
+        "garment_type": "jeans",
+        "color": "blue",
+        "usage": "casual",
+        "gender": "men",
+        "material": "denim",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_007",
+        "category": "clothing",
+        "garment_type": "chinos",
+        "color": "beige",
+        "usage": "casual",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "slim"
+    },
+    {
+        "id": "G_008",
+        "category": "clothing",
+        "garment_type": "hoodie",
+        "color": "grey",
+        "usage": "casual",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "oversized"
+    },
+    {
+        "id": "G_009",
+        "category": "clothing",
+        "garment_type": "jacket",
+        "color": "black",
+        "usage": "casual",
+        "gender": "men",
+        "material": "denim",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_010",
+        "category": "clothing",
+        "garment_type": "sweater",
+        "color": "brown",
+        "usage": "casual",
+        "gender": "men",
+        "material": "wool",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_011",
+        "category": "clothing",
+        "garment_type": "kurta",
+        "color": "cream",
+        "usage": "ethnic",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_012",
+        "category": "clothing",
+        "garment_type": "kurta",
+        "color": "maroon",
+        "usage": "ethnic",
+        "gender": "men",
+        "material": "silk",
+        "pattern": "embroidered",
+        "fit": "regular"
+    },
+    {
+        "id": "G_013",
+        "category": "clothing",
+        "garment_type": "sherwani",
+        "color": "gold",
+        "usage": "ethnic",
+        "gender": "men",
+        "material": "silk",
+        "pattern": "embroidered",
+        "fit": "regular"
+    },
+    {
+        "id": "G_014",
+        "category": "clothing",
+        "garment_type": "track_pants",
+        "color": "black",
+        "usage": "sports",
+        "gender": "men",
+        "material": "polyester",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_015",
+        "category": "clothing",
+        "garment_type": "shorts",
+        "color": "grey",
+        "usage": "sports",
+        "gender": "men",
+        "material": "polyester",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_016",
+        "category": "clothing",
+        "garment_type": "tshirt",
+        "color": "white",
+        "usage": "sports",
+        "gender": "men",
+        "material": "polyester",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_017",
+        "category": "clothing",
+        "garment_type": "jersey",
+        "color": "red",
+        "usage": "sports",
+        "gender": "men",
+        "material": "polyester",
+        "pattern": "printed",
+        "fit": "regular"
+    },
+    {
+        "id": "G_018",
+        "category": "clothing",
+        "garment_type": "shirt",
+        "color": "pink",
+        "usage": "casual",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_019",
+        "category": "clothing",
+        "garment_type": "jeans",
+        "color": "black",
+        "usage": "casual",
+        "gender": "men",
+        "material": "denim",
+        "pattern": "solid",
+        "fit": "slim"
+    },
+    {
+        "id": "G_020",
+        "category": "clothing",
+        "garment_type": "chinos",
+        "color": "olive",
+        "usage": "casual",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_021",
+        "category": "clothing",
+        "garment_type": "hoodie",
+        "color": "black",
+        "usage": "casual",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "oversized"
+    },
+    {
+        "id": "G_022",
+        "category": "clothing",
+        "garment_type": "jacket",
+        "color": "blue",
+        "usage": "casual",
+        "gender": "men",
+        "material": "denim",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_023",
+        "category": "clothing",
+        "garment_type": "sweater",
+        "color": "grey",
+        "usage": "casual",
+        "gender": "men",
+        "material": "wool",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_024",
+        "category": "clothing",
+        "garment_type": "shirt",
+        "color": "grey",
+        "usage": "formal",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_025",
+        "category": "clothing",
+        "garment_type": "trousers",
+        "color": "navy blue",
+        "usage": "formal",
+        "gender": "men",
+        "material": "wool",
+        "pattern": "solid",
+        "fit": "slim"
+    },
+    {
+        "id": "G_026",
+        "category": "clothing",
+        "garment_type": "blazer",
+        "color": "grey",
+        "usage": "formal",
+        "gender": "men",
+        "material": "wool",
+        "pattern": "checked",
+        "fit": "slim"
+    },
+    {
+        "id": "G_027",
+        "category": "clothing",
+        "garment_type": "kurta",
+        "color": "white",
+        "usage": "ethnic",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_028",
+        "category": "clothing",
+        "garment_type": "kurta",
+        "color": "navy blue",
+        "usage": "ethnic",
+        "gender": "men",
+        "material": "silk",
+        "pattern": "embroidered",
+        "fit": "regular"
+    },
+    {
+        "id": "G_029",
+        "category": "clothing",
+        "garment_type": "track_pants",
+        "color": "grey",
+        "usage": "sports",
+        "gender": "men",
+        "material": "polyester",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_030",
+        "category": "clothing",
+        "garment_type": "shorts",
+        "color": "black",
+        "usage": "sports",
+        "gender": "men",
+        "material": "polyester",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_031",
+        "category": "clothing",
+        "garment_type": "tshirt",
+        "color": "blue",
+        "usage": "casual",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_032",
+        "category": "clothing",
+        "garment_type": "jeans",
+        "color": "light blue",
+        "usage": "casual",
+        "gender": "men",
+        "material": "denim",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_033",
+        "category": "clothing",
+        "garment_type": "chinos",
+        "color": "brown",
+        "usage": "casual",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "slim"
+    },
+    {
+        "id": "G_034",
+        "category": "clothing",
+        "garment_type": "hoodie",
+        "color": "green",
+        "usage": "casual",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "oversized"
+    },
+    {
+        "id": "G_035",
+        "category": "clothing",
+        "garment_type": "jacket",
+        "color": "olive",
+        "usage": "casual",
+        "gender": "men",
+        "material": "denim",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_036",
+        "category": "clothing",
+        "garment_type": "sweater",
+        "color": "navy",
+        "usage": "casual",
+        "gender": "men",
+        "material": "wool",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_037",
+        "category": "clothing",
+        "garment_type": "shirt",
+        "color": "white",
+        "usage": "formal",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "striped",
+        "fit": "slim"
+    },
+    {
+        "id": "G_038",
+        "category": "clothing",
+        "garment_type": "trousers",
+        "color": "charcoal",
+        "usage": "formal",
+        "gender": "men",
+        "material": "wool",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "G_039",
+        "category": "clothing",
+        "garment_type": "blazer",
+        "color": "black",
+        "usage": "formal",
+        "gender": "men",
+        "material": "wool",
+        "pattern": "solid",
+        "fit": "slim"
+    },
+    {
+        "id": "G_040",
+        "category": "clothing",
+        "garment_type": "shirt",
+        "color": "lavender",
+        "usage": "formal",
+        "gender": "men",
+        "material": "cotton",
+        "pattern": "solid",
+        "fit": "regular"
+    },
+    {
+        "id": "F_001",
+        "category": "footwear",
+        "garment_type": "formal_shoes",
+        "color": "black",
+        "usage": "formal",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "F_002",
+        "category": "footwear",
+        "garment_type": "formal_shoes",
+        "color": "brown",
+        "usage": "formal",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "F_003",
+        "category": "footwear",
+        "garment_type": "loafers",
+        "color": "tan",
+        "usage": "formal",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "F_004",
+        "category": "footwear",
+        "garment_type": "sneakers",
+        "color": "white",
+        "usage": "casual",
+        "gender": "men",
+        "material": "canvas"
+    },
+    {
+        "id": "F_005",
+        "category": "footwear",
+        "garment_type": "sneakers",
+        "color": "black",
+        "usage": "casual",
+        "gender": "men",
+        "material": "canvas"
+    },
+    {
+        "id": "F_006",
+        "category": "footwear",
+        "garment_type": "sandals",
+        "color": "brown",
+        "usage": "casual",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "F_007",
+        "category": "footwear",
+        "garment_type": "sandals",
+        "color": "black",
+        "usage": "casual",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "F_008",
+        "category": "footwear",
+        "garment_type": "running_shoes",
+        "color": "blue",
+        "usage": "sports",
+        "gender": "men",
+        "material": "synthetic"
+    },
+    {
+        "id": "F_009",
+        "category": "footwear",
+        "garment_type": "running_shoes",
+        "color": "grey",
+        "usage": "sports",
+        "gender": "men",
+        "material": "synthetic"
+    },
+    {
+        "id": "F_010",
+        "category": "footwear",
+        "garment_type": "sports_shoes",
+        "color": "black",
+        "usage": "sports",
+        "gender": "men",
+        "material": "synthetic"
+    },
+    {
+        "id": "F_011",
+        "category": "footwear",
+        "garment_type": "ethnic_jutti",
+        "color": "tan",
+        "usage": "ethnic",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "F_012",
+        "category": "footwear",
+        "garment_type": "ethnic_jutti",
+        "color": "brown",
+        "usage": "ethnic",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "F_013",
+        "category": "footwear",
+        "garment_type": "flip_flops",
+        "color": "blue",
+        "usage": "casual",
+        "gender": "men",
+        "material": "rubber"
+    },
+    {
+        "id": "F_014",
+        "category": "footwear",
+        "garment_type": "flip_flops",
+        "color": "black",
+        "usage": "casual",
+        "gender": "men",
+        "material": "rubber"
+    },
+    {
+        "id": "F_015",
+        "category": "footwear",
+        "garment_type": "sneakers",
+        "color": "grey",
+        "usage": "casual",
+        "gender": "men",
+        "material": "canvas"
+    },
+    {
+        "id": "A_001",
+        "category": "accessory",
+        "garment_type": "watch",
+        "color": "black",
+        "usage": "formal",
+        "gender": "men",
+        "material": "metal"
+    },
+    {
+        "id": "A_002",
+        "category": "accessory",
+        "garment_type": "watch",
+        "color": "silver",
+        "usage": "formal",
+        "gender": "men",
+        "material": "metal"
+    },
+    {
+        "id": "A_003",
+        "category": "accessory",
+        "garment_type": "belt",
+        "color": "brown",
+        "usage": "formal",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "A_004",
+        "category": "accessory",
+        "garment_type": "belt",
+        "color": "black",
+        "usage": "formal",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "A_005",
+        "category": "accessory",
+        "garment_type": "wallet",
+        "color": "brown",
+        "usage": "formal",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "A_006",
+        "category": "accessory",
+        "garment_type": "wallet",
+        "color": "black",
+        "usage": "formal",
+        "gender": "men",
+        "material": "leather"
+    },
+    {
+        "id": "A_007",
+        "category": "accessory",
+        "garment_type": "backpack",
+        "color": "grey",
+        "usage": "casual",
+        "gender": "men",
+        "material": "fabric"
+    },
+    {
+        "id": "A_008",
+        "category": "accessory",
+        "garment_type": "backpack",
+        "color": "black",
+        "usage": "casual",
+        "gender": "men",
+        "material": "fabric"
+    },
+    {
+        "id": "A_009",
+        "category": "accessory",
+        "garment_type": "sunglasses",
+        "color": "black",
+        "usage": "casual",
+        "gender": "men",
+        "material": "plastic"
+    },
+    {
+        "id": "A_010",
+        "category": "accessory",
+        "garment_type": "sunglasses",
+        "color": "brown",
+        "usage": "casual",
+        "gender": "men",
+        "material": "plastic"
+    },
+    {
+        "id": "A_011",
+        "category": "accessory",
+        "garment_type": "cap",
+        "color": "blue",
+        "usage": "sports",
+        "gender": "men",
+        "material": "cotton"
+    },
+    {
+        "id": "A_012",
+        "category": "accessory",
+        "garment_type": "cap",
+        "color": "black",
+        "usage": "sports",
+        "gender": "men",
+        "material": "cotton"
+    },
+    {
+        "id": "A_013",
+        "category": "accessory",
+        "garment_type": "gym_bag",
+        "color": "blue",
+        "usage": "sports",
+        "gender": "men",
+        "material": "polyester"
+    },
+    {
+        "id": "A_014",
+        "category": "accessory",
+        "garment_type": "gym_bag",
+        "color": "black",
+        "usage": "sports",
+        "gender": "men",
+        "material": "polyester"
+    },
+    {
+        "id": "A_015",
+        "category": "accessory",
+        "garment_type": "scarf",
+        "color": "grey",
+        "usage": "casual",
+        "gender": "men",
+        "material": "wool"
+    }
+]

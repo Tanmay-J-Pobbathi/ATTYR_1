@@ -281,7 +281,10 @@ def extract_and_classify_garments(
 
 def main():
     patch_groundingdino_for_transformers_v5()
-    device = "cuda" if torch.cuda.is_available() else "cpu"
+    
+    # FORCING CPU INFERENCE: Given the 4GB VRAM constraint, loading GroundingDINO, 
+    # SAM, and EfficientNet alongside Llama 3B will instantly cause a CUDA Out-Of-Memory crash.
+    device = "cpu"
     print("Using device:", device)
 
     base_output_dir = "garments"
@@ -301,7 +304,7 @@ def main():
 
     print("Loading Classifiers...")
     classifier_model = load_classifier("models/best_model_v2.pth")
-    jewelry_model = load_accessory_classifier("accessories_model/best_model_v2.pth")
+    jewelry_model = load_accessory_classifier("models/best_model_v2_Acc.pth")
     
     # Passing on RemBG since SAM handles removing the background natively
     # rembg_session = rembg.new_session("u2net_human_seg")
@@ -336,15 +339,18 @@ def main():
             print(f"[{img_name}] Only 1 person detected. Auto-selecting Person [0].")
             choice_id = 0
         else:
-            choice_str = input(f"Enter the person ID (0 to {len(p_boxes)-1}) to analyze, or type 'skip': ").strip().lower()
-            if choice_str == 'skip': continue
-            try:
-                choice_id = int(choice_str)
-                if choice_id < 0 or choice_id >= len(p_boxes):
-                    raise ValueError()
-            except:
-                print("Invalid selection. Skipping image.")
-                continue
+            # Automate selection by picking the largest bounding box area
+            largest_idx = 0
+            largest_area = 0
+            for idx, box in enumerate(p_boxes):
+                x1, y1, x2, y2 = map(int, box)
+                area = (x2 - x1) * (y2 - y1)
+                if area > largest_area:
+                    largest_area = area
+                    largest_idx = idx
+                    
+            print(f"[{img_name}] Multiple people detected. Auto-selecting largest Person [{largest_idx}].")
+            choice_id = largest_idx
                 
         output_dir = os.path.join(base_output_dir, base_name, f"person_{choice_id}")
         os.makedirs(output_dir, exist_ok=True)

@@ -16,3 +16,10 @@ ATTYR-efficientnetv2-M/
 *.pt
 *.pth
 *.h5
+
+# Backend & Semantic Search
+temp_uploads/
+visual_logs/
+closet_vectors.npy
+closet_1.json
+.pytest_cache/

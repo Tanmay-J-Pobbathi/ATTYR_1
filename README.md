@@ -35,3 +35,17 @@ Because machine learning models are too large for GitHub, you must download the 
 * **groundingdino weights:** if not able to download then use this direct download link [groundingdino_swinb_cogcoor.pth](https://github.com/IDEA-Research/GroundingDINO/releases/download/v0.1.0-alpha2/groundingdino_swinb_cogcoor.pth)
 * **SAM:** [meta SAM](https://dl.fbaipublicfiles.com/segment_anything/sam_vit_b_01ec64.pth)
 
+## 🌐 Unified FastAPI Stylist Server
+
+ATTYR_1 has been completely unified into a monolithic Backend API that pairs the raw segmentation pipeline with an advanced **Marqo-FashionCLIP** vector indexer and a localized **Llama 3.2 3B** AI Styling Engine.
+
+### Starting the Server
+```bash
+python main.py
+```
+
+### The API Endpoints
+Once the Uvicorn terminal reports `Fashion Stylist Backend Ready`, open your browser to [http://localhost:8080/docs](http://localhost:8080/docs).
+
+* `POST /upload_garments`: Upload any raw image natively through the Swagger UI. The pipeline will automatically extract garments/jewelry, classify them, append them to `closet_1.json`, and rebuild the semantic vectors. 
+* `POST /style`: Send a natural English text query (e.g. *"I need a business outfit in Bangalore for a summer evening"*) and the local LLM will utilize the extracted dataset to return a mathematically validated full-body outfit paired with localized weather logic.

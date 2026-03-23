@@ -7,55 +7,35 @@ from PIL import Image
 import numpy as np
 import cv2
 
-ENCODER_PATH = "accessories_model/label_encoders.json"
-DEVICE = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+ENCODER_PATH = "models/jewelry_label_encoders.json"
+# FORCING CPU INFERENCE: Prevents 4GB VRAM crash during multi-model parallel inference
+DEVICE = torch.device("cpu")
 
 if os.path.exists(ENCODER_PATH):
     with open(ENCODER_PATH, 'r') as f:
         encoders = json.load(f)
-    TYPE_CLASSES     = encoders.get('accessory_type', [])
+    TYPE_CLASSES     = encoders.get('garment', [])
     COLOR_CLASSES    = encoders.get('color', [])
-    MATERIAL_CLASSES = encoders.get('material', [])
+    USAGE_CLASSES    = encoders.get('usage', [])
+    GENDER_CLASSES   = encoders.get('gender', [])
 else:
-    TYPE_CLASSES, COLOR_CLASSES, MATERIAL_CLASSES = [], [], []
+    TYPE_CLASSES, COLOR_CLASSES, USAGE_CLASSES, GENDER_CLASSES = [], [], [], []
 
-class AccessoryMultiOutputModel(nn.Module):
-    def __init__(self, n_type, n_color, n_material):
-        super().__init__()
-        base = models.efficientnet_v2_m(weights=None)
-        self.backbone   = nn.Sequential(*list(base.children())[:-1])
-        self.bottleneck = nn.Sequential(
-            nn.Flatten(),
-            nn.Linear(1280, 512),
-            nn.BatchNorm1d(512),
-            nn.ReLU(),
-            nn.Dropout(0.3),
-        )
-        self.head_type     = nn.Linear(512, n_type)
-        self.head_color    = nn.Linear(512, n_color)
-        self.head_material = nn.Linear(512, n_material)
+from classifier import FashionMultiOutputModel
 
-    def forward(self, x):
-        features = self.backbone(x)
-        features = self.bottleneck(features)
-        return (
-            self.head_type(features),
-            self.head_color(features),
-            self.head_material(features),
-        )
-
-def load_accessory_classifier(model_path="accessories_model/best_model_v2.pth"):
+def load_accessory_classifier(model_path="models/best_model_v2_Acc.pth"):
     print("Loading ATTYR Accessory Classifier...")
-    model = AccessoryMultiOutputModel(
-        n_type     = len(TYPE_CLASSES),
-        n_color    = len(COLOR_CLASSES),
-        n_material = len(MATERIAL_CLASSES),
+    model = FashionMultiOutputModel(
+        n_garment = len(TYPE_CLASSES),
+        n_color   = len(COLOR_CLASSES),
+        n_usage   = len(USAGE_CLASSES),
+        n_gender  = len(GENDER_CLASSES),
     ).to(DEVICE)
     try:
         model.load_state_dict(torch.load(model_path, map_location=DEVICE))
-        print(f"✅ Accessory model loaded from {model_path}")
+        print(f"[SUCCESS] Accessory model loaded from {model_path}")
     except Exception as e:
-        print(f"⚠️ Warning: Could not load accessory model. Error: {e}")
+        print(f"[WARNING] Could not load accessory model. Error: {e}")
     model.eval()
     return model
 
@@ -75,16 +55,18 @@ def predict_accessory_attributes(image_bgr: np.ndarray, model: nn.Module) -> dic
     pil_image = Image.fromarray(image_rgb)
     tensor = preprocess(pil_image).unsqueeze(0).to(DEVICE)
     
-    t_out, c_out, m_out = model(tensor)
+    t_out, c_out, u_out, g_out = model(tensor)
     
     t_probs = torch.softmax(t_out, dim=1)[0].cpu()
     c_probs = torch.softmax(c_out, dim=1)[0].cpu()
-    m_probs = torch.softmax(m_out, dim=1)[0].cpu()
+    u_probs = torch.softmax(u_out, dim=1)[0].cpu()
+    g_probs = torch.softmax(g_out, dim=1)[0].cpu()
 
     # Get top 1 index
     t_idx = t_probs.argmax().item()
     c_idx = c_probs.argmax().item()
-    m_idx = m_probs.argmax().item()
+    u_idx = u_probs.argmax().item()
+    g_idx = g_probs.argmax().item()
 
     accessory_type = TYPE_CLASSES[t_idx]
     
@@ -93,11 +75,13 @@ def predict_accessory_attributes(image_bgr: np.ndarray, model: nn.Module) -> dic
         "garment_type": accessory_type,
         "accessory_type": accessory_type, 
         "color":        COLOR_CLASSES[c_idx] if len(COLOR_CLASSES) > 0 else "unknown",
-        "material":     MATERIAL_CLASSES[m_idx] if len(MATERIAL_CLASSES) > 0 else "unknown",
+        "usage":        USAGE_CLASSES[u_idx] if len(USAGE_CLASSES) > 0 else "unknown",
+        "gender":       GENDER_CLASSES[g_idx] if len(GENDER_CLASSES) > 0 else "unknown",
         "confidence": {
             "type": round(t_probs[t_idx].item() * 100, 2),
             "color": round(c_probs[c_idx].item() * 100, 2),
-            "material": round(m_probs[m_idx].item() * 100, 2)
+            "usage": round(u_probs[u_idx].item() * 100, 2),
+            "gender": round(g_probs[g_idx].item() * 100, 2)
         }
     }
     return result

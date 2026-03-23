@@ -12,7 +12,8 @@ import cv2
 # ══════════════════════════════════════════════════════════
 ENCODER_PATH = "models/label_encoders.json"
 IMG_SIZE     = 224
-DEVICE       = torch.device("cuda" if torch.cuda.is_available() else "cpu")
+# FORCING CPU INFERENCE: Prevents 4GB VRAM crash during multi-model parallel inference
+DEVICE       = torch.device("cpu")
 
 # Load encoders
 with open(ENCODER_PATH, 'r') as f:
@@ -111,9 +112,9 @@ def load_classifier(model_path="models/best_model_v2.pth"):
     ).to(DEVICE)
     try:
         model.load_state_dict(torch.load(model_path, map_location=DEVICE))
-        print(f"✅ Classifer model loaded from {model_path}")
+        print(f"[SUCCESS] Classifer model loaded from {model_path}")
     except Exception as e:
-        print(f"⚠️ Warning: Could not load EfficientNet weights! {e}")
+        print(f"[WARNING] Could not load EfficientNet weights! {e}")
     model.eval()
     return model
 
